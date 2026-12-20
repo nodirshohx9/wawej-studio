@@ -26,3 +26,18 @@ html{scroll-padding-top:110px}
 @media(max-width:820px){.solutions{padding-top:82px;padding-bottom:82px}.offer-grid{grid-template-columns:1fr 1fr}.offer-card:last-child{grid-column:auto;min-height:430px}.footer-links{gap:15px}}
 @media(max-width:620px){.solutions{padding-top:68px;padding-bottom:68px}.offer-grid{grid-template-columns:1fr;gap:11px}.offer-card,.offer-card:last-child{min-height:0;padding:24px 21px;grid-column:auto}.offer-symbol{margin-top:30px}.offer-card h3{font-size:27px}.offer-card ul{margin:18px 0 22px}.solutions-note{align-items:flex-start;flex-direction:column;gap:9px}.solutions-note .text-btn{width:100%;justify-content:space-between}.footer{grid-template-columns:1fr!important;gap:16px}.footer-links{grid-column:auto;padding-bottom:0;justify-content:flex-start}}
 @media(prefers-reduced-motion:reduce){.offer-card,.services .service-card,.offer-cta{transition:none}.offer-card:hover,.services .service-card:hover{transform:none}}
+
+/* ZAR MEBEL independent concept portfolio preview */
+.project-status.concept-status{border-color:rgba(185,148,98,.35);background:rgba(185,148,98,.09);color:#d9bb8c}
+.project-status.concept-status .status-dot{background:#c5a06a;box-shadow:0 0 0 4px rgba(197,160,106,.1),0 0 18px rgba(197,160,106,.4)}
+.zar-visual{background:#29251f;isolation:isolate}
+.zar-visual>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.72);transition:transform .8s ease}
+.project-zar:hover .zar-visual>img{transform:scale(1.035)}
+.zar-visual-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(31,27,22,.72),rgba(31,27,22,.16) 80%),linear-gradient(0deg,rgba(31,27,22,.38),transparent 55%)}
+.zar-visual-copy{position:absolute;left:9%;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;color:#f1e8d9}
+.zar-visual-copy>span{font-size:9px;letter-spacing:.24em;color:#d2b68c}
+.zar-visual-copy strong{font:500 clamp(42px,5vw,72px)/.95 Georgia,serif;letter-spacing:-.04em;margin:22px 0}
+.zar-visual-copy small{font-size:8px;letter-spacing:.2em;color:#d6c9b6}
+.concept-flag{position:absolute;right:22px;top:22px;padding:10px 13px;background:rgba(28,26,22,.8);border:1px solid rgba(236,216,183,.32);color:#f0dfc2;font-size:8px;font-weight:800;letter-spacing:.14em}
+.zar-visual .madeby{color:#eadcc7;z-index:2}.zar-visual .madeby strong{color:#f2d8ae}
+@media(max-width:620px){.zar-visual-copy strong{font-size:50px}.concept-flag{right:12px;top:12px;font-size:7px;padding:8px 9px}}
